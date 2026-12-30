@@ -8,7 +8,7 @@ All three notebooks load their data remotely, so they run anywhere with an inter
 |---|---------|---------|------|
 | 1 | [Surface Argo data by basin: temperature, salinity and TEOS-10 density](notebooks/01_argo_surface_density.ipynb) | Descriptive stats, Pearson/Spearman correlation, Shapiro-Wilk, Levene, Welch's t-test, Mann-Whitney U, finite-difference derivatives of the equation of state | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/01_argo_surface_density.ipynb) · [nbviewer](https://nbviewer.org/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/01_argo_surface_density.ipynb) |
 | 2 | [Bacterial abundance at Pivers Island, 2011 to 2013](notebooks/02_bacteria_pivers_island.ipynb) | Log transforms, partial correlation, effective sample size for autocorrelated series, linear and multi-linear regression, AIC/BIC model selection, leave-one-year-out validation, PCA, ANOVA, Kruskal-Wallis, Tukey HSD | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/02_bacteria_pivers_island.ipynb) · [nbviewer](https://nbviewer.org/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/02_bacteria_pivers_island.ipynb) |
-| 3 | [El Niño and tropical Pacific warming, 1910 to 2010](notebooks/ass3_elnino_21157832.ipynb) | Linear trends, seasonal anomalies, Niño 3.4 index, power spectra (periodogram, Welch), EOF/PCA, sensitivity tests | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/ass3_elnino_21157832.ipynb) · [nbviewer](https://nbviewer.org/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/ass3_elnino_21157832.ipynb) |
+| 3 | [El Niño and tropical Pacific warming, 1910 to 2010](notebooks/03_elnino_ersst.ipynb) | Linear trends, seasonal anomalies, Niño 3.4 index, power spectra (periodogram, Welch), EOF/PCA, sensitivity tests | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/03_elnino_ersst.ipynb) · [nbviewer](https://nbviewer.org/github/nvrs-stack/ocean-data-analysis/blob/main/notebooks/03_elnino_ersst.ipynb) |
 
 ---
 
@@ -44,6 +44,8 @@ All three notebooks load their data remotely, so they run anywhere with an inter
 ---
 
 ## 3. How regular is El Niño, and how much has the tropical Pacific warmed?
+
+![First two EOF patterns of tropical Pacific SST, with their time series against the Niño 3.4 and Modoki indices](figures/elnino_eof_patterns.png)
 
 **Data:** monthly sea surface temperature from NOAA ERSST v5 on a 2° grid (January 1854 to March 2021), with 1910 to 2010 used for the main analysis. The Niño 3.4 index is the average over 5°S to 5°N and 170°W to 120°W, checked against the CPC version.
 
