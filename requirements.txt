@@ -5,3 +5,9 @@ scipy
 scikit-learn
 gsw
 jupyterlab
+xarray
+netCDF4
+cartopy
+fsspec
+aiohttp
+requests
